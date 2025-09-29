@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banco Gabriel</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body onload="carregar()">
+    <main>
+        <header>
+            <h1>
+                $ BANCO GABRIEL
+            </h1>
+            <div id="res_hora">
+
+            </div>
+        </header>
+        <article>
+            <aside id="ld_esquerdo">
+                <img src="imagem/perfil.png" alt="foto de perfil">
+            </aside>
+            <aside id="ld_direito">
+                <h1>
+                    <u>SISTEMA FINANCEIRO</u>
+                </h1>
+                <div>
+                    <label for="Valor Gasto">
+                        DIGITE O VALOR GASTO:
+                        <input type="number" name="Vgasto" id="Vgasto">
+                    </label>
+                    <input type="button" value="Adicionar" onclick="add()">
+                </div>
+                <div>
+                    <select name="res_gasto" id="res_gasto" size="15">
+                        <option value="valorGasto" style="text-align: center
+                        ;">------- VALOR GASTO -------</option>
+                    </select>
+                </div>
+            </aside>
+        </article>
+    </main>
+    <script src="js/script.js"></script>
+</body>
+</html>
